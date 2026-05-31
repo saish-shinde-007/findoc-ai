@@ -39,3 +39,22 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+# === safety ignores (added during cleanup) ===
+.env
+.env.*
+!.env.example
+!.env.*.example
+!.env.sample
+!.env.template
+venv/
+.venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+node_modules/
+dist/
+build/
+.next/
+.DS_Store
+*.log
